@@ -1,0 +1,6 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+scripts/sensitive-terms.local.json
+.DS_Store
+*.log
