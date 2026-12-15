@@ -14,27 +14,26 @@ const teek = defineTeekConfig({
   // —— 默认主题 themeConfig 项 ——
   nav: [
     { text: '首页', link: '/' },
-    {
-      text: '架构系列',
-      items: [
-        { text: '总纲：完整生命周期与架构蓝图', link: '/arch/00-lifecycle-blueprint' },
-        { text: '人机协同：挂起与恢复', link: '/arch/05-hitl-suspend-resume' },
-        { text: '可靠性工程', link: '/arch/06-reliability-engineering' },
-        { text: '交付一致性', link: '/arch/07-delivery-consistency' }
-      ]
-    }
+    { text: '建设手册', link: '/arch/00-lifecycle-blueprint' }
   ],
 
   sidebar: {
     '/arch/': [
       {
-        text: '生产级 Agent 架构设计',
+        text: '生产级 Agent 建设手册',
         collapsed: false,
         items: [
           { text: '00 · 总纲：完整生命周期与架构蓝图', link: '/arch/00-lifecycle-blueprint' },
+          { text: '01 · 会话接入层', link: '/arch/01-session-admission' },
+          { text: '02 · 编排与配置层', link: '/arch/02-orchestration-config' },
+          { text: '03 · 执行层', link: '/arch/03-execution-pipeline' },
+          { text: '04 · 工具与沙箱体系', link: '/arch/04-tools-sandbox' },
           { text: '05 · 人机协同：挂起与恢复', link: '/arch/05-hitl-suspend-resume' },
-          { text: '06 · 可靠性工程：崩溃恢复与跨副本', link: '/arch/06-reliability-engineering' },
-          { text: '07 · 交付一致性：时长协议与证据引用', link: '/arch/07-delivery-consistency' }
+          { text: '06 · 可靠性工程', link: '/arch/06-reliability-engineering' },
+          { text: '07 · 交付一致性', link: '/arch/07-delivery-consistency' },
+          { text: '08 · 可观测性', link: '/arch/08-observability' },
+          { text: '09 · 治理与安全', link: '/arch/09-governance-security' },
+          { text: '10 · 演进路线图', link: '/arch/10-roadmap' }
         ]
       }
     ],
