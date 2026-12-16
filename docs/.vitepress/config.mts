@@ -33,7 +33,8 @@ const teek = defineTeekConfig({
           { text: '07 · 交付一致性', link: '/arch/07-delivery-consistency' },
           { text: '08 · 可观测性', link: '/arch/08-observability' },
           { text: '09 · 治理与安全', link: '/arch/09-governance-security' },
-          { text: '10 · 演进路线图', link: '/arch/10-roadmap' }
+          { text: '10 · 演进路线图', link: '/arch/10-roadmap' },
+          { text: '11 · 能力面：有据问答、提示词体系与多模态输入', link: '/arch/11-grounded-capability' }
         ]
       }
     ],
